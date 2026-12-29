@@ -9,7 +9,6 @@ I build AI systems end-to-end, from architecture and LLM integration to deployme
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alfredobb-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfredobb/)
 [![SubventRadar](https://img.shields.io/badge/SaaS-subventradar.com-1F6FEB)](https://www.subventradar.com)
 ![Open to](https://img.shields.io/badge/open%20to-remote%20roles%20%26%20contracts-2EA043)
-
 </div>
 
 ## What I work on
